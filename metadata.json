@@ -1,0 +1,5 @@
+{
+  "name": "Chatbot Trợ lý Bán hàng Gemini",
+  "description": "Một ứng dụng để tạo, tinh chỉnh và kiểm tra một chatbot trợ lý bán hàng được cung cấp bởi Gemini API. Người dùng có thể xác định persona của chatbot, tương tác với nó và chạy các bài kiểm tra được xác định trước để đánh giá hiệu suất của nó.",
+  "requestFramePermissions": []
+}
